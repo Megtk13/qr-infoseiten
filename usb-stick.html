@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risiko: USB-Stick</title>
+<style>
+  :root{--ink:#2b2f27;--muted:#5f6358;--bg:#e9e8e1;--card:#fbfbf6;--head:#323a2c;--olive:#4b5a36;--olive-l:#e6eadc;--line:#cfd0c5;--warn:#fff6dc;--warn-b:#ead9a2}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+  header{background:var(--head);color:#fff;padding:28px 20px 26px}
+  header .k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.9;margin:0 0 6px}
+  header h1{font-size:28px;margin:0 0 6px;line-height:1.2}
+  header p{margin:0;font-size:16px;opacity:.95}
+  main{max-width:560px;margin:0 auto;padding:18px 16px}
+  .levels{display:flex;gap:6px;margin-bottom:14px}
+  .levels span{flex:1;text-align:center;font-size:13px;font-weight:600;padding:8px 0;border-radius:8px;background:#dcdcd2;color:#8b8e83}
+  .levels .on{background:var(--olive);color:#fff}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:12px}
+  .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+  h2{font-size:24px;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 12px;font-size:15px}
+  svg{display:block;width:100%;height:auto;margin:6px 0 4px}
+  h3{font-size:17px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+  h3 .n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--olive);color:#fff;font-size:13px}
+  p{margin:0;font-size:16px}
+  ul{margin:4px 0 0;padding-left:20px;font-size:16px}
+  li{margin:4px 0}
+  .merk{background:var(--olive);border-color:var(--olive);text-align:center}
+  .merk p{font-size:20px;font-weight:700;color:#fff}
+  .hint{background:var(--warn);border-color:var(--warn-b)}
+  footer{color:var(--muted);font-size:13px;text-align:center;padding:6px 8px 24px}
+</style>
+</head>
+<body>
+<header>
+  <p class="k">Angewandte Forschung · Demo</p>
+  <h1>Automotive IT-Sicherheit</h1>
+  <p>QR-Infoseite am USB-Anschluss</p>
+</header>
+<main>
+  <div class="levels" aria-label="Schwierigkeitsgrad">
+    <span class="on">Noob</span><span>Casual</span><span>Pro</span><span>Geek</span>
+  </div>
+
+  <div class="card">
+    <p class="lbl">Risiko</p>
+    <h2>USB-Stick</h2>
+    <p class="sub">Du stehst gerade am USB-Anschluss deines Dienstwagens.</p>
+    <svg viewBox="0 0 320 140" role="img" aria-label="Ein fremder USB-Stick mit verstecktem Virus vor einem USB-Anschluss">
+      <rect x="0" y="0" width="320" height="140" rx="12" fill="#eceee4"/>
+      <!-- Anschluss -->
+      <rect x="226" y="44" width="70" height="52" rx="8" fill="#323a2c"/>
+      <rect x="240" y="60" width="42" height="20" rx="3" fill="#cfd8dc"/>
+      <text x="261" y="114" text-anchor="middle" font-size="12" fill="#323a2c">USB-Anschluss</text>
+      <!-- Stick -->
+      <rect x="40" y="52" width="110" height="36" rx="8" fill="#5f6b52"/>
+      <rect x="150" y="59" width="34" height="22" rx="3" fill="#b0bec5"/>
+      <!-- Virus -->
+      <g transform="translate(95,70)">
+        <circle r="13" fill="#c62828"/>
+        <g stroke="#c62828" stroke-width="3" stroke-linecap="round">
+          <line x1="0" y1="-13" x2="0" y2="-20"/><line x1="0" y1="13" x2="0" y2="20"/>
+          <line x1="-13" y1="0" x2="-20" y2="0"/><line x1="13" y1="0" x2="20" y2="0"/>
+          <line x1="-9" y1="-9" x2="-14" y2="-14"/><line x1="9" y1="9" x2="14" y2="14"/>
+          <line x1="9" y1="-9" x2="14" y2="-14"/><line x1="-9" y1="9" x2="-14" y2="14"/>
+        </g>
+      </g>
+      <!-- Stopp-Pfeil -->
+      <line x1="190" y1="70" x2="216" y2="70" stroke="#c62828" stroke-width="4" stroke-dasharray="5 4"/>
+      <text x="95" y="114" text-anchor="middle" font-size="12" fill="#323a2c">Fremder Stick</text>
+      <text x="203" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#c62828">?</text>
+    </svg>
+  </div>
+
+  <div class="card">
+    <h3><span class="n">1</span>Was ist das Risiko?</h3>
+    <p>Ein fremder USB-Stick kann Schadsoftware enthalten, auch wenn er harmlos aussieht.</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="n">2</span>Was kann passieren?</h3>
+    <p>Steckst du ihn im Dienstwagen ein, kann das Programm unbemerkt auf das Infotainment-System zugreifen, Daten auslesen oder Funktionen stören.</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="n">3</span>Was soll ich tun?</h3>
+    <ul>
+      <li>Nur eigene oder dienstlich freigegebene Geräte einstecken.</li>
+      <li>Gefundene USB-Sticks ungeprüft bei der IT abgeben.</li>
+      <li>Im Zweifel: nicht einstecken und nachfragen.</li>
+    </ul>
+  </div>
+
+  <div class="card merk">
+    <p>Erst prüfen, dann einstecken!</p>
+  </div>
+
+  <div class="card hint">
+    <h3>Kein USB-Anschluss in deinem Fahrzeug?</h3>
+    <p>Die Regel gilt trotzdem für alle anderen Geräte, zum Beispiel Laptop oder Diensthandy.</p>
+  </div>
+
+  <footer>Demonstrationsprototyp · Hochschule Hof. Kein offizielles Angebot der Bundeswehr. Keine personenbezogenen Daten werden erhoben oder gespeichert.</footer>
+</main>
+</body>
+</html>
