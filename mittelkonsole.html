@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mittelkonsole und Anschlüsse</title>
+<style>
+  :root{--ink:#2b2f27;--muted:#5f6358;--bg:#e9e8e1;--card:#fbfbf6;--head:#323a2c;--olive:#4b5a36;--olive-l:#e6eadc;--line:#cfd0c5;--warn:#fff6dc;--warn-b:#ead9a2}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+  header{background:var(--head);color:#fff;padding:28px 20px 26px}
+  header .k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.9;margin:0 0 6px}
+  header h1{font-size:28px;margin:0 0 6px;line-height:1.2}
+  header p{margin:0;font-size:16px;opacity:.95}
+  main{max-width:560px;margin:0 auto;padding:18px 16px}
+  .levels{display:flex;gap:6px;margin-bottom:14px}
+  .levels span{flex:1;text-align:center;font-size:13px;font-weight:600;padding:8px 0;border-radius:8px;background:#dcdcd2;color:#8b8e83}
+  .levels .on{background:var(--olive);color:#fff}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:12px}
+  .lbl{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+  h2{font-size:24px;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 12px;font-size:15px}
+  svg{display:block;width:100%;height:auto;margin:6px 0 4px}
+  h3{font-size:17px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+  h3 .n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--olive);color:#fff;font-size:13px}
+  p{margin:0;font-size:16px}
+  ul{margin:4px 0 0;padding-left:20px;font-size:16px}
+  li{margin:4px 0}
+  .merk{background:var(--olive);border-color:var(--olive);text-align:center}
+  .merk p{font-size:20px;font-weight:700;color:#fff}
+  .hint{background:var(--warn);border-color:var(--warn-b)}
+  footer{color:var(--muted);font-size:13px;text-align:center;padding:6px 8px 24px}
+  .risk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+  .risk .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+  .risk h2{font-size:21px;margin:0}
+  .tag{font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;color:#fff;white-space:nowrap}
+  .noob{background:#4b7a36}.casual{background:#3d6a8a}.pro{background:#b5731f}.geek{background:#7a3a3a}
+  .row{margin:8px 0}.row b{display:block;font-size:13px;letter-spacing:.04em;color:var(--olive);text-transform:uppercase;margin-bottom:2px}
+  .ms{margin-top:12px;background:var(--olive);color:#fff;border-radius:10px;padding:10px 12px;font-weight:700;text-align:center}
+  .intro{font-size:15px;color:var(--muted);margin:0 0 14px}
+  .src{font-size:12px;color:var(--muted);margin-top:8px}
+</style>
+</head>
+<body>
+<header>
+  <p class="k">Angewandte Forschung · Demo</p>
+  <h1>Automotive IT-Sicherheit</h1>
+  <p>Standort E · Mittelkonsole</p>
+</header>
+<main>
+  <p class="intro">Hier lädst du dein Handy und steckst Geräte ein. Zwei einfache Regeln schützen dich:</p>
+  <section class="risk">
+    <div class="top"><h2>USB-Stick</h2><span class="tag noob">Noob</span></div>
+    <div class="row"><b>Was ist das Risiko?</b>Ein fremder USB-Stick kann Schadsoftware enthalten, auch wenn er harmlos aussieht.</div>
+    <div class="row"><b>Was kann passieren?</b>Das Programm greift unbemerkt auf das Infotainment-System zu, liest Daten aus oder stört Funktionen.</div>
+    <div class="row"><b>Was soll ich tun?</b>Nur eigene oder dienstlich freigegebene Geräte einstecken. Gefundene Sticks ungeprüft bei der IT abgeben.</div>
+    <div class="ms">Erst prüfen, dann einstecken!</div>
+  </section>
+  <section class="risk">
+    <div class="top"><h2>Ladekabel mit Daten</h2><span class="tag noob">Noob</span></div>
+    <div class="row"><b>Was ist das Risiko?</b>Viele Ladekabel übertragen nicht nur Strom, sondern auch Daten.</div>
+    <div class="row"><b>Was kann passieren?</b>Mit einem fremden oder manipulierten Kabel können Daten vom Handy ausgelesen oder Schadsoftware übertragen werden.</div>
+    <div class="row"><b>Was soll ich tun?</b>Nur das eigene oder ein dienstlich ausgegebenes Kabel nutzen. Fremde Kabel liegen lassen und melden.</div>
+    <div class="ms">Eigenes Kabel, eigene Sicherheit!</div>
+  </section>
+  <div class="card hint"><p>Kein USB-Anschluss in deinem Fahrzeug? Die Regeln gelten trotzdem für Laptop, Diensthandy und Ladeadapter.</p></div>
+  <footer>Demonstrationsprototyp · Hochschule Hof. Kein offizielles Angebot der Bundeswehr. Keine personenbezogenen Daten werden erhoben oder gespeichert.<br>Quellen: ENISA (2019), UNECE R155 (2021), BSI IT-Grundschutz-Kompendium (2023).</footer>
+</main>
+</body>
+</html>
